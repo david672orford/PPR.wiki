@@ -1,1 +1,0 @@
-[DeletePage](DeletePage)

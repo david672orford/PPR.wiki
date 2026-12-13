@@ -1,10 +1,6 @@
 # New PS2PS Filtering Scheme
 
-
-
 ## Input Filter
-
-
 
 This filter will take as input:
 
@@ -14,9 +10,9 @@ This filter will take as input:
 
 It will produce as output a PostScript job containing:
 
-* the *!PS-Adobe magic sequence
-* a comment containing the offset of the first character after %%EOF
-* the text of the job with comments upgraded to DSC 3.0 and possibly with binary object sequences marked
+* The %!PS-Adobe magic sequence
+* A comment containing the offset of the first character after %%EOF
+* The text of the job with comments upgraded to DSC 3.0 and possibly with binary object sequences marked
 * %%EOF
 * A table of contents for trailing data
 * The IPP options
@@ -25,8 +21,6 @@ It will produce as output a PostScript job containing:
 * A table for each section listing the offset and length of each %%BeginFeature, %%IncludeFeature, or %%IncludeResource section with in the section or page
 
 ## Output Filter
-
-
 
 This filter will take as input:
 
@@ -38,8 +32,9 @@ This filter will take as input:
 This filter will perform the following operations:
 
 * Insert fonts which it has but the receipient does not
-* Insert resources (generally for PPR's *2ps filters)
+* Insert resources (generally for PPR's \*2ps filters)
 * Insert PPD features (if so instructed)
 * Perform page ordering, copies generation, and N-Up operations (if so instructed)
 
-The filter will be instructed to perform the last two operations if it is being run by pprdrv or if it is sending to a spooler which is not PPR.
+The filter will be instructed to perform the last two operations if it is being
+run by pprdrv or if it is sending to a spooler which is not PPR.
